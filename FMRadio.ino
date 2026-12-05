@@ -85,6 +85,7 @@ void setup()
   delay(100);
   radio.setStereoNoiseCancellingOff();
   delay(100);
+  digitalWrite(LEDPin, HIGH);
   newFrequency = sFrequency[i];
   radio.selectFrequency(sFrequency[i]);
   initScreen();
